@@ -1,0 +1,29 @@
+services:
+  www:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    environment:
+      DB_HOST: db
+      DB_NAME: wordwell
+      DB_USER: wordwell_app
+      DB_PASSWORD: ${DB_PASSWORD}
+
+  db:
+    image: mysql:8.0
+    restart: always
+    volumes:
+      - mysql:/var/lib/mysql
+      - ./database.sql:/docker-entrypoint-initdb.d/database.sql:ro
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: wordwell
+      MYSQL_USER: wordwell_app
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+
+volumes:
+  mysql:
