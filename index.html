@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find the right English word with Wordwell, a simple synonym dictionary.">
+  <title>Wordwell — Find the right word.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header shell">
+    <a class="brand" href="./" aria-label="Wordwell home"><span class="mark" aria-hidden="true">w<span>.</span></span>wordwell<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation"><a href="#dictionary">Dictionary</a><a href="#about">About</a></nav>
+    <span class="edition"><span></span> THE WORD COLLECTION</span>
+  </header>
+  <main class="shell" id="dictionary">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-line"></span> YOUR EVERYDAY THESAURUS</p>
+        <h1 id="hero-title">Find the<br>right <em>word.</em></h1>
+        <p class="intro">A little word can make a big difference. Explore synonyms, discover new expressions, and say exactly what you mean.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <span class="art-star">✳</span><span class="art-small">01 / LANGUAGE</span>
+        <div class="paper paper-back"><span>adj.</span><strong>bright.</strong></div>
+        <div class="paper paper-front"><span>THE ART OF EXPRESSION</span><strong>Aa<span>.</span></strong><i></i><small>One idea. Many words.</small></div>
+        <span class="art-caption">GOOD WORDS, GOOD THINGS.</span>
+      </div>
+    </section>
+    <section class="workspace" aria-label="Synonym search">
+      <div class="search-area">
+        <form id="search-form" role="search">
+          <label for="word-input" class="sr-only">Enter an English word</label>
+          <svg class="search-icon" width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.4 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="word-input" name="word" type="search" placeholder="Enter a word..." autocomplete="off" maxlength="50" required>
+          <kbd title="Focus search">/</kbd>
+          <button class="search-button" type="submit">Find synonyms <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="suggestions"><span>Try a word:</span><button data-word="happy">happy</button><button data-word="beautiful">beautiful</button><button data-word="brave">brave</button><button data-word="serene">serene</button><button data-word="creative">creative</button></div>
+      </div>
+      <div class="content-grid">
+        <section class="result-panel" aria-labelledby="results-title">
+          <div class="panel-top"><h2 id="results-title">Dictionary results</h2><span class="panel-tag">ENGLISH / EN</span></div>
+          <div id="results" aria-live="polite" aria-atomic="true"><div class="empty"><span class="empty-icon" aria-hidden="true">Aa</span><h3>Every word opens a door.</h3><p>Search above to find new ways to express yourself.</p></div></div>
+        </section>
+        <aside class="side">
+          <section class="daily-card">
+            <div class="daily-top"><span class="side-label">WORTH A WORD</span><span class="spark" aria-hidden="true">✳</span></div>
+            <p class="daily-word">Serene<span>.</span></p><p class="daily-pos">adjective</p>
+            <p class="daily-def">Calm, peaceful, and free from disturbance.</p>
+            <button class="text-button" data-word="serene">Explore this word <span aria-hidden="true">↗</span></button>
+          </section>
+          <section class="random-card"><div><h3>Feeling curious?</h3><p>Discover something new.</p></div><button id="random-button" aria-label="Discover a random word" title="Discover a random word"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h2c5 0 7 12 12 12h4m-4-4 4 4-4 4M3 18h2c1.7 0 3.1-1.4 4.4-3.4M14 8.8C15 7 16 6 17 6h4m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></section>
+        </aside>
+      </div>
+    </section>
+    <section id="about" class="about"><span class="about-number">01 / ABOUT</span><div><h2>Small words. Bigger possibilities.</h2><p>Wordwell is a curated English synonym dictionary. Search a word, compare alternatives, and choose the one that best fits your context.</p></div><span class="about-symbol" aria-hidden="true">“</span></section>
+  </main>
+  <footer class="shell footer"><span>© 2026 Wordwell. Made for the curious.</span><span>UNIX Environment &amp; Tools <span class="footer-dot">●</span> Course project</span></footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
